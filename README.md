@@ -18,8 +18,8 @@
    ```
 
 2. 프로젝트가 열리면 오른쪽 아래에 Gradle 로딩이 끝날 때까지 기다립니다. 처음엔 몇 분 걸릴 수 있어요.
-3. `src/main/java/com/example/demo/DemoApplication.java`를 열고 ▶ 버튼으로 실행합니다.
-4. 콘솔에 `Started DemoApplication`이 보이면 준비 끝!
+3. `src/main/java/com/example/board/BoardApplication.java`를 열고 ▶ 버튼으로 실행합니다.
+4. 콘솔에 `Started BoardApplication`이 보이면 준비 끝!
 
 ## 들어 있는 것
 

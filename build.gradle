@@ -7,10 +7,9 @@ plugins {
 group = 'com.example'
 version = '0.0.1-SNAPSHOT'
 
-java {
-	toolchain {
-		languageVersion = JavaLanguageVersion.of(21)
-	}
+// JDK 17 이상이면 어떤 버전으로 열어도 Java 17 기준으로 빌드해요
+tasks.withType(JavaCompile).configureEach {
+	options.release = 17
 }
 
 repositories {

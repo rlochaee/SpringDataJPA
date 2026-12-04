@@ -6,7 +6,7 @@
 ## 준비물
 
 - IntelliJ IDEA
-- JDK 21 (없으면 IntelliJ에서 File → Project Structure → SDK → Download JDK로 받을 수 있어요)
+- JDK 17 이상 (없으면 IntelliJ에서 File → Project Structure → SDK → Download JDK로 받을 수 있어요)
 
 ## 시작하기
 
@@ -25,7 +25,7 @@
 | 항목 | 내용 |
 | --- | --- |
 | Spring Boot | 4.2.0 |
-| Java | 21 |
+| Java | 17 |
 | 의존성 | Spring Web, Spring Data JPA, H2 Database, Lombok, Swagger(springdoc) |
 | DB | H2 메모리 DB (서버를 끄면 데이터가 사라져요) |
 
